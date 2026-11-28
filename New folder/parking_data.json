@@ -1,0 +1,229 @@
+{
+  "slots": [
+    {
+      "id": 1,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 2,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 3,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 4,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 5,
+      "status": "Occupied",
+      "customer": "Priya",
+      "vehicle": "Bike",
+      "number": "KA03CD5678",
+      "entry": 1795758629.6775453,
+      "ticket": "DEMO005"
+    },
+    {
+      "id": 6,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 7,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 8,
+      "status": "Occupied",
+      "customer": "Arun",
+      "vehicle": "SUV",
+      "number": "KA05EF9012",
+      "entry": 1795758629.6775475,
+      "ticket": "DEMO008"
+    },
+    {
+      "id": 9,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 10,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 11,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    },
+    {
+      "id": 12,
+      "status": "Available",
+      "customer": "",
+      "vehicle": "",
+      "number": "",
+      "entry": 0,
+      "ticket": ""
+    }
+  ],
+  "rates": {
+    "Bike": 20,
+    "Car": 40,
+    "SUV": 60,
+    "Truck": 100
+  },
+  "transactions": [
+    {
+      "ticket": "PK1795783314794",
+      "slot": 1,
+      "customer": "manoj",
+      "vehicle": "Car",
+      "number": "KA01NH1234",
+      "hours": 2,
+      "amount": 80.0,
+      "rate": 40.0
+    },
+    {
+      "ticket": "DEMO002",
+      "slot": 2,
+      "customer": "Rahul",
+      "vehicle": "Car",
+      "number": "KA01AB1234",
+      "hours": 2,
+      "amount": 80.0,
+      "rate": 40.0
+    },
+    {
+      "ticket": "PK1795773598483",
+      "slot": 1,
+      "customer": "manoj",
+      "vehicle": "Bike",
+      "number": "KA01NH1234",
+      "hours": 2,
+      "amount": 40.0,
+      "rate": 20.0
+    },
+    {
+      "ticket": "PK1795759137653",
+      "slot": 1,
+      "customer": "7958462159",
+      "vehicle": "Bike",
+      "number": "KA02MF1234",
+      "hours": 20,
+      "rate": 20.0,
+      "amount": 400.0,
+      "entry": "27-11-2026 11:28:57 AM",
+      "exit": "27-11-2026 11:29:17 AM"
+    },
+    {
+      "ticket": "PK1795758700559",
+      "slot": 1,
+      "customer": "1234567891",
+      "vehicle": "Bike",
+      "number": "KA01MF1234",
+      "hours": 70,
+      "rate": 20.0,
+      "amount": 1400.0,
+      "entry": "27-11-2026 11:21:40 AM",
+      "exit": "27-11-2026 11:22:05 AM"
+    }
+  ],
+  "history": [
+    {
+      "time": "27-11-2026 06:12:13 PM",
+      "message": "Checkout for KA01NH1234: Rs.80.0."
+    },
+    {
+      "time": "27-11-2026 06:11:54 PM",
+      "message": "KA01NH1234 checked in from booking, Slot 1."
+    },
+    {
+      "time": "27-11-2026 06:11:46 PM",
+      "message": "KA01NH1234 booked Slot 1."
+    },
+    {
+      "time": "27-11-2026 03:30:34 PM",
+      "message": "Checkout for KA01AB1234: Rs.80.0."
+    },
+    {
+      "time": "27-11-2026 03:30:18 PM",
+      "message": "Checkout for KA01NH1234: Rs.40.0."
+    },
+    {
+      "time": "27-11-2026 03:29:58 PM",
+      "message": "KA01NH1234 checked in from booking, Slot 1."
+    },
+    {
+      "time": "27-11-2026 03:29:45 PM",
+      "message": "KA01NH1234 booked Slot 1."
+    },
+    {
+      "time": "27-11-2026 11:29:17 AM",
+      "message": "Slot 1 checkout completed. Vehicle KA02MF1234. Bill Rs.400.0."
+    },
+    {
+      "time": "27-11-2026 11:28:57 AM",
+      "message": "Booked vehicle KA02MF1234 checked into Slot 1."
+    },
+    {
+      "time": "27-11-2026 11:28:52 AM",
+      "message": "Slot 1 booked by 7958462159."
+    },
+    {
+      "time": "27-11-2026 11:22:05 AM",
+      "message": "Slot 1 checkout completed. Vehicle KA01MF1234. Bill Rs.1400.0."
+    },
+    {
+      "time": "27-11-2026 11:21:40 AM",
+      "message": "Booked vehicle KA01MF1234 checked into Slot 1."
+    },
+    {
+      "time": "27-11-2026 11:21:14 AM",
+      "message": "Slot 1 booked by 1234567891."
+    }
+  ],
+  "revenue": 2000.0
+}
